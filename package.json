@@ -1,0 +1,15 @@
+{
+  "name": "bgmi-sensitivity-calculator",
+  "version": "6.1.0",
+  "description": "BGMI Sensitivity Calculator by Ajinkya2OP",
+  "private": true,
+  "engines": {
+    "node": ">=18"
+  },
+  "dependencies": {
+    "@supabase/supabase-js": "^2.39.0"
+  },
+  "scripts": {
+    "dev": "wrangler pages dev ."
+  }
+}
